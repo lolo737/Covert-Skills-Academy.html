@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sea Currach Making: suggested changes</title>
+<style>
+body{font:1.0625rem/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:64rem;margin:0 auto;padding:1.5rem 1.25rem;color:#1a1a1a}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:.5rem .6rem;border-bottom:1px solid #ddd}
+th{background:#f3f3f3}
+td:first-child{font-weight:700;white-space:nowrap}
+</style></head><body>
+<h1>Sea Currach Making: suggested changes</h1>
+<p>Page reviewed: <a href="https://nationalinventoryich.ccs.gov.ie/sea-currach-making/">nationalinventoryich.ccs.gov.ie/sea-currach-making/</a>, 5 December 2026. 23 suggestions, most important first.</p>
+<table>
+<thead><tr><th scope="col">Priority</th><th scope="col">Where</th><th scope="col">What we found</th><th scope="col">Suggested fix</th></tr></thead>
+<tbody>
+<tr><td>High</td><td>Gallery</td><td>The console shows “$(...).carousel is not a function” on page load, so the carousel script is not running. The gallery markup also appears twice in the page (14 image tags for 7 photos).</td><td>Replace the carousel with the plain grid in the CSS file and article HTML. No JavaScript, works on phones, and each photo opens full size.</td></tr>
+<tr><td>High</td><td>Contact email</td><td>The email in the page header is nationalich@css.gov.ie. The Department’s own application form gives nationalich@ccs.gov.ie, and the site itself is on ccs.gov.ie.</td><td>Very likely a typo (css instead of ccs). Correct it to nationalich@ccs.gov.ie, or confirm css.gov.ie is a real domain, because mail sent to the wrong one will bounce or go astray.</td></tr>
+<tr><td>High</td><td>Contact details</td><td>The entry names the West Clare Currach Club but gives no email, phone number or website.</td><td>Add at least one way to reach the club (marked in the preview).</td></tr>
+<tr><td>High</td><td>Cully Marrinan sentence</td><td>“the last boat he built at 92 years is staged in Kilkee and is 60 years old” cannot be right as written.</td><td>Confirm the facts: his age when he built it, the boat’s age, or both.</td></tr>
+<tr><td>Medium</td><td>Photo alt text</td><td>All seven gallery photos have empty alt text, so screen-reader users get nothing.</td><td>Descriptive alt text added for each photo (see article HTML).</td></tr>
+<tr><td>Medium</td><td>Banner image</td><td>Alt text is “Image 1”, and the picture is rock art (Ballinakilly), not a currach.</td><td>Swap for a currach photograph. Until then mark it decorative with alt="".</td></tr>
+<tr><td>Medium</td><td>Photo credits</td><td>No photo has a caption or credit.</td><td>Add photographer or archive credits (marked in the preview).</td></tr>
+<tr><td>Medium</td><td>Typo: has / have</td><td>“the skills of the craft has been passed”</td><td>“the skills of the craft have been passed”</td></tr>
+<tr><td>Medium</td><td>Typo: craft man</td><td>“from craft man to apprentice”</td><td>“from craftsman to apprentice”</td></tr>
+<tr><td>Medium</td><td>Typo: terms how</td><td>“unique in Europe in terms how it is built”</td><td>“in terms of how it is built”</td></tr>
+<tr><td>Medium</td><td>Typo: shoulder</td><td>“carried on crews’ shoulder”</td><td>“carried on crews’ shoulders”</td></tr>
+<tr><td>Medium</td><td>Typo: a half a ton</td><td>“can carry a half a ton of fish”</td><td>“can carry half a ton of fish”</td></tr>
+<tr><td>Low</td><td>Punctuation</td><td>“stored above the high tide line; tied down to resist…” (semicolon where a comma is needed)</td><td>Comma instead.</td></tr>
+<tr><td>Medium</td><td>Out-of-date wording</td><td>“Over the last 15 years” was true in 2019. The club began in 2004, so it is now about 22 years.</td><td>“Since 2004” (marked in the preview so you can confirm the 30+ boats figure).</td></tr>
+<tr><td>Medium</td><td>No meta description</td><td>Search engines currently write their own snippet.</td><td>Suggested wording in the head-tags file.</td></tr>
+<tr><td>Medium</td><td>Page language</td><td>The page declares lang="en-US".</td><td>Use en-IE, and lang="ga" on Irish-language links and pages.</td></tr>
+<tr><td>Medium</td><td>Headings</td><td>Two &lt;h1&gt; elements (site name and page title) and two empty &lt;h5&gt; elements.</td><td>One &lt;h1&gt; per page. Remove the empty headings.</td></tr>
+<tr><td>Medium</td><td>Skip link and landmarks</td><td>No skip link and no &lt;main&gt; element were found.</td><td>Add both (see the head-tags file). Keyboard users currently tab through the whole menu on every page.</td></tr>
+<tr><td>Low</td><td>Body text size</td><td>Body text is 14px.</td><td>16 to 17px is much easier to read (included in the CSS file).</td></tr>
+<tr><td>Low</td><td>Lists</td><td>The funding agencies and the publications are not set out as lists.</td><td>Proper bulleted lists (done in the article HTML). Consider linking the publications.</td></tr>
+<tr><td>Low</td><td>File names</td><td>Gallery files are called Picture1.jpg to Picture7.jpg.</td><td>Descriptive names help search and anyone maintaining the media library.</td></tr>
+<tr><td>Low</td><td>Dating</td><td>There is no “last reviewed” or inscription date on the page.</td><td>Add one so readers know how current the entry is.</td></tr>
+<tr><td>Low</td><td>Legacy script</td><td>jQuery Migrate is still loaded, a sign of old plugin code.</td><td>Worth a check by whoever maintains the theme.</td></tr>
+</tbody></table>
+</body></html>
