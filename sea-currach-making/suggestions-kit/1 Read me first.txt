@@ -1,0 +1,51 @@
+SEA CURRACH MAKING: SUGGESTED IMPROVEMENTS
+==========================================
+
+Hello,
+
+We are all in the same boat here, even if it is only a currach. I had a look
+at the Sea Currach Making page on the National Inventory of Intangible Cultural
+Heritage website and noted a handful of things that could be tidied up. None of
+it is a criticism of the entry itself, which is a lovely piece of heritage
+writing. These are small technical and wording fixes, and I have done the
+legwork so your web team does not have to.
+
+WHAT IS IN THIS ZIP
+-------------------
+2 Suggested changes.html
+    Open in any browser. A one-page list of everything found, most important
+    first.
+
+3 Corrected page preview.html
+    The page with the fixes applied, so you can see the result. Yellow
+    highlights are things only you can answer (a contact address, photo
+    credits, one sentence that cannot be right as written). Needs an internet
+    connection to show the photographs.
+
+4 For the web team (folder)
+    article-content.html     Corrected page body, ready to paste in. Items
+                             needing a decision are marked with QUERY comments.
+    accessibility-and-gallery.css
+                             Replaces the broken gallery carousel with a
+                             simple grid and adds a skip link and focus styles.
+    head-tags.html           Language, meta description, skip link and heading
+                             fixes.
+
+THE FOUR THINGS WORTH DOING FIRST
+---------------------------------
+1. The photo gallery script is failing, so the carousel is not working.
+2. The email address in the page header ends in css.gov.ie, but the site and
+   the Department's application form use ccs.gov.ie
+   (nationalich@ccs.gov.ie). It looks like a typo, so enquiries sent from
+   that page may never arrive.
+3. The page gives no way to contact the West Clare Currach Club.
+4. The Cully Marrinan sentence says the last boat he built "at 92 years" is
+   "60 years old". Both cannot be true.
+
+I have not changed any facts. Wording fixes are typos and grammar only, and one
+date reference ("Over the last 15 years") is marked for you to confirm.
+
+Happy to talk any of it through.
+
+Niall O'Hara
+niallohara82@gmail.com

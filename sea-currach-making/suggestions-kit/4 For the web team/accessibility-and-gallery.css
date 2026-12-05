@@ -1,0 +1,25 @@
+/* Sea Currach Making - suggested fixes. Drop into the theme stylesheet.
+   Replaces the carousel (which currently throws "$(...).carousel is not a function")
+   with a plain responsive grid that needs no JavaScript. */
+
+/* 1. Skip link */
+.skip-link{position:absolute;left:.5rem;top:-4rem;background:#111;color:#fff;padding:.6rem 1rem;z-index:1000}
+.skip-link:focus{top:.5rem}
+
+/* 2. Readable body text (currently 14px) */
+.entry-content p, .entry-content li, article p, article li{font-size:1.0625rem;line-height:1.65;max-width:70ch}
+
+/* 3. Visible focus for keyboard users */
+a:focus-visible{outline:3px solid #0b57d0;outline-offset:2px}
+
+/* 4. Gallery grid */
+.currach-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:1rem;margin:1.5rem 0;padding:0;list-style:none}
+.currach-gallery li{margin:0}
+.currach-gallery figure{margin:0}
+.currach-gallery img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#eee}
+.currach-gallery figcaption{font-size:.875rem;margin-top:.35rem}
+
+/* 5. Facts table */
+.facts{border-collapse:collapse;width:100%;margin:0 0 1.5rem}
+.facts th,.facts td{text-align:left;padding:.5rem .75rem;border-bottom:1px solid #ddd;vertical-align:top}
+.facts th{width:11rem;font-weight:600}
